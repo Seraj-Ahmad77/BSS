@@ -3,6 +3,7 @@ import { FaArrowRight, FaBars, FaBookOpen, FaBullseye, FaFlask, FaGraduationCap,
 import { info, courses, teachers } from './data.js'
 import EnquiryForm from './EnquiryForm.jsx'
 import { wrap, card, cta, icon, grid, title as h3, chip } from './ui.js'
+import Footer from './Footer.jsx'
 
 const links = [['courses', 'Courses'], ['teachers', 'Teachers'], ['navodaya', 'Navodaya'], ['fees', 'Timing & Fees'], ['admission', 'Admission'], ['location', 'Location']]
 const icons = [FaBookOpen, FaFlask, FaBullseye]
@@ -165,6 +166,7 @@ export default function App() {
         <p>Manyata Prapt · Reg. No. {info.regNo}</p>
         {teachers.map((t) => <p key={t.phone}>{t.name}: <a href={`tel:+91${t.phone}`}>{t.phone}</a></p>)}
       </footer>
+      <Footer/>
     </>
   )
 }
