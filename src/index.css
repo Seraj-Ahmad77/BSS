@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* Website ke rang aur font */
+@theme {
+  --color-navy: #0c1830;
+  --color-gold: #c9a45c;
+  --color-ivory: #f8f4ea;
+  --color-cream: #fffdf8;
+  --color-bronze: #80601f;
+  --font-sans: 'Segoe UI', system-ui, sans-serif;
+  --font-serif: Georgia, 'Times New Roman', serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; line-height: 1.6; }
+  body {
+    color: var(--color-navy);
+    background-color: var(--color-ivory);
+    background-image: radial-gradient(rgba(201,164,92,.22) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  svg { display: inline; vertical-align: -.125em; }
+  button { cursor: pointer; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+}
+
+/* Hero ka background: sunehri roshni + halki grid */
+@utility bg-hero {
+  background-image:
+    radial-gradient(ellipse at 80% 40%, rgba(201,164,92,.25), transparent 55%),
+    linear-gradient(rgba(201,164,92,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201,164,92,.07) 1px, transparent 1px);
+  background-size: auto, 44px 44px, 44px 44px;
+}
