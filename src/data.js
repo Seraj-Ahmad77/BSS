@@ -8,8 +8,8 @@ export const info = {
 }
 
 export const teachers = [
-  { name: 'Manish Kumar', subjects: ['Chemistry', 'English', 'Biology'], phone: '9648086841',image: "/teachers/teacher1.jpeg" },
-  { name: 'Sanjay Kumar Prajapati', subjects: ['Maths', 'Hindi', 'Physics', 'Arts'], phone: '9889803329',image: "/teachers/teacher2.jpeg" },
+  { name: 'Manish Kumar', subjects: ['Chemistry', 'English', 'Biology'], phone: '9648086841',image: "/teachers/teacher2.jpeg" },
+  { name: 'Sanjay Kumar Prajapati', subjects: ['Maths', 'Hindi', 'Physics', 'Arts'], phone: '8318140056',image: "/teachers/teacher1.jpeg" },
 ]
 
 export const courses = [
